@@ -1,0 +1,7 @@
+﻿# Outputs directory
+outputs/*
+!outputs/.gitkeep
+
+# Work directory
+work/*
+!work/.gitkeep
